@@ -1,0 +1,8 @@
+#game {
+  width: 300px;
+  margin: 50px auto 0;
+  text-align: center;
+}
+#game button {
+  margin-top: 10px;
+}
